@@ -1,0 +1,469 @@
+:root {
+  --bg: #000000;
+  --grad1: #8190CD;
+  --grad2: #c891ff;
+  --grad3: #F26F71;
+  --grad4: #E66539;  
+  --text: #D3C6D8;
+  --font-display: "Climate Crisis", sans-serif; font-variation-settings: "YEAR" 1990;
+  --font-body: "Jersey 10", sans-serif;
+  --h1: clamp(2rem, 6vw, 7rem);
+  --h2: clamp(2rem, 5vw, 3.8rem);
+  --p: clamp(0.01rem, 3vw, 2.2rem);
+  --tp: clamp(0.01rem, 3vw, 2.5rem);
+
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+@keyframes slide-gradient {
+    0% {
+        background-position: 0% 100%;
+    }
+    100% {
+        background-position: 100% 0%;
+    }
+}
+
+@keyframes zoom-in {
+    0% {
+        opacity: 0; /* Al inicio (0%), el texto es invisible */
+        transform: scale(0.8); 
+    }
+    100% {
+        opacity: 1; /* Al final (100%), el texto es completamente visible */
+        transform: scale(1);
+    }
+}
+
+@keyframes fade-in {
+    0% {
+        opacity: 0; /* Al inicio (0%), el texto es invisible */
+    
+    }
+    100% {
+        opacity: 1; /* Al final (100%), el texto es completamente visible */
+    }
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+
+.intro {
+    opacity: 0;
+    animation-name: fade-in;
+    animation-duration: 0.5s; 
+    animation-fill-mode: forwards; 
+    animation-delay: 0.1s;
+    min-height: 100vh;
+    background-image: url(imagenes/bg1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 5vw, 2rem);
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.intro h1 {
+    background: linear-gradient(45deg, var(--grad1), var(--grad1), var(--grad1), var(--grad1), var(--grad2), var(--grad3), var(--grad4), var(--grad3), var(--grad2), var(--grad1), var(--grad2), var(--grad3), var(--grad4), var(--grad3), var(--grad2), var(--grad1));
+    background-size: 400% 100%;
+    -webkit-background-clip: text;  
+    background-clip: text;
+    color: transparent;             
+    opacity: 0;
+    animation: fade-in 0s forwards, slide-gradient 15s cubic-bezier(.04,.84,.43,.95)infinite alternate; 
+    animation-delay: 0.1s;
+    
+    font-family: var(--font-display);
+    font-size: var(--h1);
+}
+.intro p {
+    opacity: 0;
+    animation-name: zoom-in;
+    animation-duration: 0.5s; 
+    animation-fill-mode: forwards; 
+    animation-delay: 0.5s;
+    font-size: 3vw;
+}
+
+.about{
+    padding-top:15vh;
+    padding-bottom: 15vh;
+    background-image: url(imagenes/bg2.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: var(--font-body);
+    font-size: var(--p);                    
+}
+.primerafila{
+    display: grid;
+    grid-template-columns: 1fr 1fr;  
+    place-items: center;
+    gap: 10px;   
+}
+.about1{
+    margin-left: 10vw;
+    display: flex;
+    justify-content: left;
+    align-items: left; 
+    max-width: 50vw;
+}
+
+.about img{  
+    max-width: 40vw;
+    height: auto;   
+    justify-self: center; 
+    align-self: center;  
+}
+
+.about2 {
+    padding-top: 10vh;
+    grid-column: 1 / -1;   /* ocupa desde la columna 1 hasta la última */
+    text-align: center;
+    max-width: 60vw;
+    margin: 0 auto;
+
+}
+.headseccion{  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw 10vw;
+    gap: 5vw;
+}
+.modeling{
+    background-image: url(imagenes/bg3.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5vh 0;
+}
+.modeling h2{
+    font-family: var(--font-display);
+    font-size: var(--h2);
+    background: linear-gradient(45deg, #fff0e2, #FFA145);
+    -webkit-background-clip: text;  
+    background-clip: text;
+    color: transparent;   
+}
+
+.modeling p{
+    background: linear-gradient(270deg, #fff0e2, #FFA145);
+    -webkit-background-clip: text;  
+    background-clip: text;
+    color: transparent;   
+}
+
+.fullimg{
+    margin: 2vw 10vw;
+    width: 80vw;
+    height: auto;   
+    justify-self: center; 
+    align-self: center;  
+    border-radius: 30px;
+}
+
+.mtext{
+    max-width: 80vw;
+    font-size: var(--tp);
+    justify-self: left; /* Centrar horizontalmente */
+    margin: 2vw 10vw;
+}
+.logos{
+    width: auto;
+    height: 10vw;
+}
+
+.imageprocessing{
+    background-image: url(imagenes/bg4.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5vh 0;
+
+   
+
+}
+.imageprocessing h2{
+    font-family: var(--font-display);
+    font-size: var(--h2);
+    background: linear-gradient(45deg,#DAD1CA, #DAD1CA, #BD8A6B, #DAD1CA, #FFFFFF);
+    -webkit-background-clip: text;  
+    background-clip: text; 
+    color: transparent;
+    text-align: left;
+}
+
+.imageprocessing p{
+    font-size: var(--tp);
+    font-family: var(--font-body); 
+    padding: 0 0 2vw;
+}
+
+.processing1, .processing2, .ktmapp, .tidal{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw 10vw;
+}
+
+
+.processing1 p{
+    text-align: right;
+    padding-right: 5vw;
+    background: linear-gradient(270deg, #DAD1CA, #DAD1CA, #BD8A6B);
+    -webkit-background-clip: text;  
+    background-clip: text;
+    color: transparent;  
+}
+
+.processing2 p{
+    text-align: left;
+    padding-left: 5vw;
+    background: linear-gradient(90deg, #DAD1CA, #DAD1CA, #BD8A6B);
+    -webkit-background-clip: text;  
+    background-clip: text;
+    color: transparent;  
+}
+
+.processingimg{
+    width: 30vw;
+    height: auto;
+    border-radius: 30px;
+}
+
+.processing3{
+    justify-self: center;
+    text-align: center;
+    margin: 5vw 10vw 0 10vw;
+    background: linear-gradient(60deg,#BD8A6B, #DAD1CA, #DAD1CA, #DAD1CA, #BD8A6B);
+    -webkit-background-clip: text;  
+    background-clip: text;
+    color: transparent;  
+}
+
+.animation{
+    background-image: url(imagenes/bg5.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5vh 0;
+ 
+}
+.animation h2{
+    font-family: var(--font-display);
+    font-size: var(--h2);
+    background: linear-gradient(45deg, #FFFFFF, #C6D6E2, #C7C7C7, #627088);
+    -webkit-background-clip: text;  
+    background-clip: text;
+    color: transparent;   
+}
+
+.animation video{
+    width: 80vw;
+    height: auto;   
+    margin: 2vw 10vw;
+    border-radius: 30px;
+
+}
+
+.animation p{
+    font-size: var(--tp);
+    font-family: var(--font-body);
+    background: linear-gradient(90deg, #C6D6E2, #ffffff, #92a5c6);
+    -webkit-background-clip: text;  
+    background-clip: text;
+    color: transparent;   
+    text-align: center;
+    margin: 0 15vw 5vh;
+}
+
+.uidesign{
+    background-image: url(imagenes/bg6.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5vh 0;
+ 
+}
+
+.uidesign h2{
+    font-family: var(--font-display);
+    font-size: var(--h2);
+    background: linear-gradient(45deg,#DAD1CA,#E66539, #c891ff, #BD8A6B, #DAD1CA, #FFFFFF);
+    -webkit-background-clip: text;  
+    background-clip: text; 
+    color: transparent;
+    text-align: left;
+}
+
+.uidesignimg{
+    max-width: 30vw;
+    height: auto;
+}
+
+.inttext{
+    display: flex;
+    flex-direction: column;
+    margin: 0 2vw;
+    font-family: var(--font-body);
+    font-size: var(--tp);
+}
+
+.inttext2{
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    margin: 0 2vw;
+    font-family: var(--font-body);
+    font-size: var(--tp);
+}
+
+.uidesign h3{
+    font-family: var(--font-display);
+    font-size: var(--p);
+}
+
+.btmtextui{
+    font-size: var(--tp);
+    font-family: var(--font-body);
+    background: linear-gradient(90deg,#DAD1CA,#E66539, #c891ff, #ffdcdc);
+    -webkit-background-clip: text;  
+    background-clip: text;
+    color: transparent;   
+    text-align: center;
+    margin:2vw 20vw 0;
+}
+
+.ktmapp{
+    background: linear-gradient(0deg,#ffffff,#C7C1B5, #E66539, #E66539);
+    -webkit-background-clip: text;  
+    background-clip: text; 
+    color: transparent;
+}
+
+.tidal{
+    background: linear-gradient(0deg,#ffffff,#DFD3BA, #D9C8EA, #c891ff);
+    -webkit-background-clip: text;  
+    background-clip: text; 
+    color: transparent; 
+}
+
+/* RESONSIVE */
+@media screen and (max-width: 768px) {
+    
+    :root{
+        --h1: 10vw;
+        --h2: 7vw;
+        --p: 5vw;
+        --tp: 5vw;
+
+
+    }
+    .primerafila {
+        grid-template-columns: 1fr; 
+        gap: 5vh;
+    }
+    .about1 {
+        max-width: 90vw; 
+        margin: 0 auto;
+        text-align: center;
+    }
+    .about img {
+        max-width: 80vw;
+    }
+    .about2 {
+        max-width: 90vw;
+        padding-top: 5vh;
+    }
+
+    .processing1, .processing2, .ktmapp, .tidal {
+        flex-direction: column; 
+        gap: 30px;
+        padding: 5vw 4vw;
+    }
+
+    .inttext{
+        order:-1;
+        
+    }
+
+    .processing1 p, .processing2 p, .inttext, .inttext2 {
+        text-align: center;
+        padding: 0;
+        margin: 0;
+        max-width: 90vw;
+    }
+
+    .processingimg, .uidesignimg {
+        max-width: 80vw;
+        width: 80vw;
+        margin: 0 auto;
+        border-radius: 0px;
+    }
+    .processing2 p{
+        order:-1;
+        
+    }
+    .headseccion {
+        flex-direction: column; 
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .logos {
+        height: 20vw; 
+        order: -1;
+        margin-bottom: -1vh; 
+    }
+
+    .fullimg{
+        margin: 2vw 2vw;
+        width: 96vw;
+        border-radius: 10px;
+    }
+
+
+    .imageprocessing h2{
+        text-align: center;
+
+    }
+    .animation video{
+        width: 96vw;
+        height: auto;   
+        margin: 2vw 2vw;
+        border-radius: 10px;
+    }
+
+    .btmtextui{
+        margin-top: 2vh;
+        padding-bottom: 2vh;
+    }
+    .mtext{
+    max-width: 92vw;
+    justify-self: center; 
+    text-align: center;
+    margin: 2vw 4vw;
+    }
+
+    .processingimg{
+    width: 90vw;
+    height: auto;
+    border-radius: 0px;
+    }
+}

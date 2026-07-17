@@ -1,0 +1,124 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Alvarado Rocha — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979..2050&family=Jersey+10&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head> 
+
+    <body>
+        <div class="intro">
+            <h1>PORTFOLIO</h1>
+            <p>Juan Alvarado Rocha</p>
+            <p>Multimedia Eng. - 8th semester</p>
+        </div>
+
+        <div class ="about">
+            <div class="primerafila">
+                <div class="abouttext">
+                <p class ="about1">Hi! My name is Juan David Alvarado Rocha.
+                I’m 21 years old and currently in my 8th semester of Multimedia Engineering at Universidad Militar Nueva Granada (UMNG).
+                I speak Spanish natively and English at a C1 level (EF SET, 2026).</p>
+                <p class ="about1"><br>I believe that design goes hand in hand with functionality, 
+                    that’s why I love to bring beautiful yet useful ideas to the world. </p>
+                </div>
+            <img src="imagenes/mifoto.png" alt="Mi foto" class="mifoto">  
+           
+            </div>
+            <p class ="about2">While my main focus is on design, as a Multimedia Engineer I develop myself in different fields. </p>
+ 
+
+        </div>
+
+        <div class="modeling">
+            <div class="headseccion">
+                <img src = "imagenes/logos modeling.png" alt="logos modeling" class="logos">
+                <h2>3D MODELING</h2>
+            </div>
+            <img src="imagenes/modeling1.png" alt="modeling1" class="fullimg">   
+            <p class ="mtext">My goal here was to create an 80's night city pop atmosphere, 
+                using warm lighting and a global illumination that simulates a sunset, 
+                and giving the LEGO textures a matte-ish finish to compensate the glossiness of the scene.
+            </p>
+            <img src="imagenes/modeling2.png" alt="modeling2" class="fullimg">   
+            <p class ="mtext">LEGO and car modeled in Maya<br>
+                LEGO UVs created in Illustrator and channels modified in Substance Painter<br>
+                Car textures created in Substance Painter<br>Full scene illuminated and rendered in Maya
+            </p>
+        </div>
+
+
+        <div class = "imageprocessing">
+             <div class="headseccion">
+                <h2>IMAGE PROCESSING</h2>
+                <img src = "imagenes/logos image.png" alt="logos imageprocessing" class="logos">
+
+            </div>
+            
+             <div class="processing1">
+                <p>The goal was to provide a solution for the detection of benign and malignant moles, 
+                    which at a glance are difficult to identify, but with a series of dermatological criteria 
+                    we were able to classify each case and potentially help to prevent the progression of skin cancer.
+                </p>
+                <img src="imagenes/imageprocessing1.png" alt="image processing 1" class="processingimg">   
+             </div>
+            <div class="processing2">
+                <img src="imagenes/imageprocessing2.png" alt="image processing 2" class="processingimg">   
+                <p>The pipeline consisted of a pre-processing of the images, segmentation of the lesion, 
+                    feature extraction using the ABC dermatological criteria (asymmetry, border and color) a
+                    nd training of a Random Forest model.<br>
+                    The data used to train the model was 700 images from the ISIC Archive 
+                    (a massive skin imaging database), resulting in a model with 71% accuracy.
+                </p>
+            </div> 
+            <p class ="processing3">This project was developed in collaboration with a classmate and built entirely in Python.</p>
+        </div>
+        <div class="animation">
+            <div class="headseccion">
+                <img src = "imagenes/logosanimation.png" alt="logos animation" class="logos">
+                <h2>3D ANIMATION</h2>
+            </div>
+            
+            <section class="video"> 
+                <video controls id="video-animacion"** width="80%">
+                    <source src="animacion.mp4" type="video/mp4">
+                </video>
+            </section>
+            <p>For this project the goal was to create 10 idle animations ready to import into Unity and make a functional keyboard-reactive gameplay<br>
+            <br>Idles animated on Maya, gameplay built in Unity.
+            </p>
+        </div>
+        <div class="uidesign">
+            <div class="headseccion">
+                <h2>UI/UX DESIGN</h2>
+                <img src = "imagenes/logo ui.png" alt="logos uidesign" class="logos">
+            </div>
+            <div class="ktmapp">
+                 <img src="imagenes/ui1.png" alt="UI example 1" class="uidesignimg">   
+                    <div class="inttext">
+                         <h3>KTM APP</h3>
+                        <p>The approach for this design was to integrate everything a KTM rider would need, including user-recommended routes, a map focused on gas stations, workshops and convenience stores,  an integration with the motorcycle and a store with accessories for it.</p>
+                    </div>
+                </div>
+            <img src="imagenes/ui2.png" alt="UI example 2" class="fullimg">   
+
+            <div class="tidal">
+                <div class="inttext2">
+                  <h3>TIDAL MOBILE APP REDESIGN</h3>
+                  <p>The idea was to declutter and modernize the TIDAL mobile app. This included condensing all menus into the bottom bar, shifting its focus toward music discovery, reorganizing UI elements for a cleaner layout, and using gradients to refresh the app's overall look and feel.</p>
+                </div>
+            <img src="imagenes/ui3.png" alt="UI example 3" class="uidesignimg">   
+
+            </div>
+            <img src="imagenes/ui4.png" alt="UI example 4" class="fullimg">   
+
+
+            <p class = "btmtextui">Both designs were created using Figma, resulting in functional prototypes, showcasing each concept.</p>
+        </div>
+    </body>
+
+</html>
