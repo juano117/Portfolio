@@ -466,4 +466,8 @@ img { max-width: 100%; display: block; }
     height: auto;
     border-radius: 0px;
     }
+    
+    .intro p{
+        font-size: 6vw;
+    }
 }
